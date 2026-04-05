@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nearby Services - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div style="max-width: 900px; margin: 0 auto; text-align: center; padding: 80px 24px 40px;">
+    <h1>Nearby Services</h1>
+    <p style="margin: 20px auto 0; max-width: 720px; color: var(--text-gray); font-size: 1.05rem;">
+      Locate hospitals, clinics, pharmacies, labs, blood banks, and ambulance services close to you. Allow location access so Vital Cure can show nearby support instantly.
+    </p>
+  </div>
+</section>
+
+<section style="padding: 0 24px 64px;">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <div class="card" style="margin-bottom: 32px; padding: 24px; background: rgba(14, 165, 165, 0.08);">
+      <h2 style="margin-bottom: 16px;">How it works</h2>
+      <ul style="list-style: disc inside; color: var(--text-gray); line-height: 1.8;">
+        <li>Request your location once to discover services nearby.</li>
+        <li>Get quick access to hospitals, clinics, pharmacies, labs, blood banks, and ambulance support.</li>
+        <li>Tap a result to open Google Maps and navigate directly.</li>
+      </ul>
+    </div>
+
+    <div id="services"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+<script>
+  // Call loadServices on page load - it will handle location request if needed
+  document.addEventListener("DOMContentLoaded", loadServices);
+</script>
+
+</body>
+</html>

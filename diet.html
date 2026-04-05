@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Body Care - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<h1 class="page-title">Body Care & Health Check</h1>
+
+<form style="max-width: 500px;">
+  <h2 style="text-align: center; margin-bottom: 24px;">Calculate Your Health Status</h2>
+  
+  <label for="height">Height (cm)</label>
+  <input type="number" id="height" placeholder="Enter height in centimeters" min="0">
+  
+  <label for="weight">Weight (kg)</label>
+  <input type="number" id="weight" placeholder="Enter weight in kilograms" min="0">
+  
+  <label for="age">Age</label>
+  <input type="number" id="age" placeholder="Enter your age" min="0">
+  
+  <button type="button" class="btn btn-primary" style="width: 100%; margin-top: 24px;" onclick="calculateBMI()">Check Health Status</button>
+  
+  <div id="bmi-result" style="margin-top: 24px;"></div>
+</form>
+
+<section style="padding: 60px 32px;">
+  <div style="max-width: 900px; margin: 0 auto;">
+    <h2 style="text-align: center; margin-bottom: 40px;">💪 Lifestyle Tips</h2>
+    <div class="grid" style="padding: 0;">
+      <div class="card">
+        <h3>🥗 Nutrition</h3>
+        <p>Balance proteins, carbs, and healthy fats. Include vegetables in every meal. Stay hydrated with 2-3 liters of water daily.</p>
+      </div>
+      <div class="card">
+        <h3>🏃 Exercise</h3>
+        <p>Aim for 150 minutes of moderate activity weekly. Include strength training 2-3 times per week for muscle health.</p>
+      </div>
+      <div class="card">
+        <h3>😴 Sleep</h3>
+        <p>Get 7-9 hours of quality sleep. Maintain consistent sleep schedule even on weekends for better recovery.</p>
+      </div>
+      <div class="card">
+        <h3>🧘 Stress</h3>
+        <p>Practice meditation, yoga, or breathing exercises. Take regular breaks from screens and enjoy outdoor time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

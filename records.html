@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Records - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<h1 class="page-title">Medical Records</h1>
+
+<form style="max-width: 600px;">
+  <h2 style="text-align: center; margin-bottom: 24px;">📋 Add Medical Record</h2>
+  
+  <label for="record">Record Details</label>
+  <textarea 
+    id="record" 
+    placeholder="e.g., Doctor visit, test results, medication, symptoms..." 
+    style="min-height: 100px; resize: vertical;"
+  ></textarea>
+  
+  <button type="button" class="btn btn-primary" style="width: 100%; margin-top: 24px;" onclick="saveRecord()">Save Record</button>
+</form>
+
+<div style="max-width: 600px; margin: 60px auto; padding: 0 32px;">
+  <h2 style="margin-bottom: 24px;">Your Records</h2>
+  <div id="records"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

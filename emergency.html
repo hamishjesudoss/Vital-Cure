@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<section style="min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 40px; background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.05));">
+  
+  <h1 style="font-size: 48px; color: #dc2626; margin-bottom: 16px; text-align: center;">🚨 EMERGENCY</h1>
+  <p style="font-size: 18px; color: var(--text-gray); text-align: center; margin-bottom: 60px; max-width: 500px;">
+    Tap the button below to send your location to emergency services and trusted contacts.
+  </p>
+
+  <button class="sos" onclick="sendSOS()">
+    <div style="display: flex; flex-direction: column; align-items: center;">
+      <span style="font-size: 32px;">🚨</span>
+      <span style="font-size: 14px; margin-top: 8px;">Tap for SOS</span>
+    </div>
+  </button>
+
+  <div style="margin-top: 60px; max-width: 600px;">
+    <div class="card" style="border-left: 4px solid #ef4444;">
+      <h3>What Happens When You Press SOS?</h3>
+      <ul style="margin-top: 16px; line-height: 1.8;">
+        <li>✓ Your current location is shared</li>
+        <li>✓ Nearby emergency services are located</li>
+        <li>✓ Your health profile is accessible</li>
+        <li>✓ Fastest route to nearest hospital opens in Google Maps</li>
+      </ul>
+    </div>
+
+    <div class="card" style="border-left: 4px solid #f59e0b; margin-top: 24px;">
+      <h3>Before Using SOS</h3>
+      <ul style="margin-top: 16px; line-height: 1.8;">
+        <li>✓ Ensure location access is enabled</li>
+        <li>✓ Keep your profile updated with emergency contact info</li>
+        <li>✓ Share your profile info with trusted family/friends</li>
+        <li>✓ For medical emergencies, also call 911</li>
+      </ul>
+    </div>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<h1 class="page-title">My Profile</h1>
+
+<form style="max-width: 600px;">
+  <h2 style="text-align: center; margin-bottom: 24px;">Edit Your Profile</h2>
+  <p style="text-align: center; color: var(--text-gray); margin-bottom: 24px;">
+    Save multiple profiles here. Each profile will appear below in the order it was added.
+  </p>
+  
+  <label for="name">Full Name</label>
+  <input type="text" id="name" placeholder="Enter your full name">
+  
+  <label for="age">Age</label>
+  <input type="number" id="age" placeholder="Enter your age" min="0">
+  
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" placeholder="Enter your phone number">
+  
+  <button type="button" class="btn btn-primary" style="width: 100%; margin-top: 24px;" onclick="saveProfile()">Save Profile</button>
+  
+  <div id="status" style="margin-top: 16px; text-align: center;"></div>
+</form>
+
+<div id="profile-display" style="max-width: 600px; margin: 40px auto; padding: 0 32px;"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

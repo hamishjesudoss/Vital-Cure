@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Perfect Nutrition for Humans</h1>
+  <p>Discover the optimal diet for peak health, longevity, and vitality.</p>
+</section>
+
+<section style="padding: 60px 32px; background: rgba(14, 165, 165, 0.05);">
+  <div style="max-width: 1200px; margin: 0 auto;">
+    <h2 style="text-align: center; margin-bottom: 40px;">The Science of Perfect Nutrition</h2>
+
+    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-bottom: 60px;">
+      <div class="card">
+        <h3>🍎 Balanced Macronutrients</h3>
+        <p>Optimal ratio: 40-50% carbohydrates, 20-30% proteins, 20-35% healthy fats. Focus on complex carbs, lean proteins, and unsaturated fats.</p>
+      </div>
+      <div class="card">
+        <h3>🥗 Micronutrient Density</h3>
+        <p>Prioritize nutrient-dense foods rich in vitamins, minerals, and antioxidants. Include colorful fruits, vegetables, nuts, and seeds.</p>
+      </div>
+      <div class="card">
+        <h3>🧬 Whole Foods Focus</h3>
+        <p>Emphasize minimally processed foods. Whole grains, legumes, fresh produce, and quality proteins form the foundation of optimal nutrition.</p>
+      </div>
+      <div class="card">
+        <h3>💧 Hydration & Fiber</h3>
+        <p>Maintain proper hydration (3-4 liters daily) and adequate fiber intake (25-35g) for digestive health and nutrient absorption.</p>
+      </div>
+    </div>
+
+    <h2 style="text-align: center; margin-bottom: 40px;">Daily Food Groups & Portions</h2>
+
+    <div style="overflow-x: auto; margin-bottom: 60px;">
+      <table style="width: 100%; border-collapse: collapse; background: rgba(255, 255, 255, 0.98); border-radius: 12px; overflow: hidden; box-shadow: var(--card-shadow); font-size: 16px; line-height: 1.5; color: #1a1a1a;">
+        <thead>
+          <tr style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white;">
+            <th style="padding: 18px; text-align: left; font-weight: 700; font-size: 18px; color: white;">Food Group</th>
+            <th style="padding: 18px; text-align: center; font-weight: 700; font-size: 18px; color: white;">Daily Servings</th>
+            <th style="padding: 18px; text-align: left; font-weight: 700; font-size: 18px; color: white;">Examples</th>
+            <th style="padding: 18px; text-align: left; font-weight: 700; font-size: 18px; color: white;">Benefits</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid rgba(14, 165, 165, 0.2);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Fruits</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">4-5 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Berries, apples, oranges, bananas, kiwi</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Vitamins C, fiber, antioxidants</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(14, 165, 165, 0.2); background: rgba(14, 165, 165, 0.05);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Vegetables</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">5-7 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Leafy greens, broccoli, carrots, tomatoes, peppers</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Vitamins A, K, folate, minerals</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(14, 165, 165, 0.2);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Whole Grains</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">6-8 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Oats, quinoa, brown rice, barley, whole wheat</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Complex carbs, B vitamins, fiber</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(14, 165, 165, 0.2); background: rgba(14, 165, 165, 0.05);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Lean Proteins</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">2-3 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Fish, poultry, eggs, legumes, tofu, nuts</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Amino acids, iron, zinc, B12</td>
+          </tr>
+          <tr style="border-bottom: 1px solid rgba(14, 165, 165, 0.2);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Healthy Fats</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">2-3 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Avocados, olive oil, nuts, seeds, fatty fish</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Omega-3s, vitamin E, brain health</td>
+          </tr>
+          <tr style="background: rgba(14, 165, 165, 0.05);">
+            <td style="padding: 18px; font-weight: 700; color: #1a1a1a; font-size: 16px;">Dairy/Alternatives</td>
+            <td style="padding: 18px; text-align: center; font-weight: 600; font-size: 16px; color: #374151;">2-3 servings</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Yogurt, milk, cheese, plant-based alternatives</td>
+            <td style="padding: 18px; font-size: 16px; color: #374151;">Calcium, vitamin D, probiotics</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 style="text-align: center; margin-bottom: 40px;">Calorie Calculator</h2>
+
+    <div style="max-width: 800px; margin: 0 auto 60px;">
+      <div class="card" style="padding: 32px;">
+        <h3 style="text-align: center; margin-bottom: 24px;">Calculate Your Daily Calorie Needs</h3>
+
+        <form id="calorieCalculator" style="display: grid; gap: 20px;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+              <label for="age" style="display: block; margin-bottom: 8px; font-weight: 600;">Age (years)</label>
+              <input type="number" id="age" min="10" max="120" placeholder="25" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+            </div>
+            <div>
+              <label for="gender" style="display: block; margin-bottom: 8px; font-weight: 600;">Gender</label>
+              <select id="gender" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+              <label for="weight" style="display: block; margin-bottom: 8px; font-weight: 600;">Weight (kg)</label>
+              <input type="number" id="weight" min="30" max="300" step="0.1" placeholder="70" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+            </div>
+            <div>
+              <label for="height" style="display: block; margin-bottom: 8px; font-weight: 600;">Height (cm)</label>
+              <input type="number" id="height" min="100" max="250" placeholder="175" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+            </div>
+          </div>
+
+          <div>
+            <label for="activity" style="display: block; margin-bottom: 8px; font-weight: 600;">Activity Level</label>
+            <select id="activity" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+              <option value="1.2">Sedentary (little/no exercise)</option>
+              <option value="1.375">Lightly active (light exercise 1-3 days/week)</option>
+              <option value="1.55">Moderately active (moderate exercise 3-5 days/week)</option>
+              <option value="1.725">Very active (hard exercise 6-7 days/week)</option>
+              <option value="1.9">Extremely active (very hard exercise & physical job)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="goal" style="display: block; margin-bottom: 8px; font-weight: 600;">Goal</label>
+            <select id="goal" style="width: 100%; padding: 12px; border: 2px solid rgba(14, 165, 165, 0.2); border-radius: 8px; font-size: 16px;">
+              <option value="maintain">Maintain weight</option>
+              <option value="lose">Lose weight (0.5kg/week)</option>
+              <option value="gain">Gain weight (0.5kg/week)</option>
+            </select>
+          </div>
+
+          <button type="button" onclick="calculateCalories()" style="padding: 14px 32px; background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: 600; cursor: pointer; margin-top: 10px;">Calculate Calories</button>
+        </form>
+
+        <div id="calorieResult" style="margin-top: 24px; padding: 20px; background: rgba(14, 165, 165, 0.05); border-radius: 8px; display: none;">
+          <h4 style="margin-bottom: 12px; color: var(--primary);">Your Daily Calorie Needs:</h4>
+          <div id="calorieOutput" style="font-size: 24px; font-weight: 700; color: var(--primary); margin-bottom: 12px;"></div>
+          <div id="calorieBreakdown" style="font-size: 14px; color: var(--text-gray);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Symptom Checker - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<h1 class="page-title">AI Symptom Checker</h1>
+
+<form style="max-width: 600px;">
+  <h2 style="text-align: center; margin-bottom: 24px;">🤖 Describe Your Symptoms</h2>
+  
+  <label for="symptoms">What are you experiencing?</label>
+  <textarea 
+    id="symptoms" 
+    placeholder="e.g., fever, cough, headache, fatigue..." 
+    style="min-height: 120px; resize: vertical;"
+  ></textarea>
+  
+  <button type="button" class="btn btn-primary" style="width: 100%; margin-top: 24px;" onclick="checkSymptoms()">Analyze Symptoms</button>
+  
+  <div id="result" style="margin-top: 24px;"></div>
+</form>
+
+<section style="padding: 60px 32px; background: rgba(14, 165, 165, 0.05);">
+  <div style="max-width: 900px; margin: 0 auto;">
+    <h2 style="text-align: center; margin-bottom: 40px;">Common Health Issues</h2>
+    <div class="grid" style="padding: 0;">
+      <div class="card">
+        <h3>🌡️ Fever</h3>
+        <p><strong>Symptoms:</strong> High temperature, chills, body aches</p>
+        <p><strong>Action:</strong> Rest, hydrate, monitor temperature. See doctor if above 103°F.</p>
+      </div>
+      <div class="card">
+        <h3>🤧 Cold & Cough</h3>
+        <p><strong>Symptoms:</strong> Sore throat, runny nose, cough</p>
+        <p><strong>Action:</strong> Use honey lozenges, stay warm, use humidifier, drink fluids.</p>
+      </div>
+      <div class="card">
+        <h3>🤕 Headache</h3>
+        <p><strong>Symptoms:</strong> Head pain, sensitivity to light</p>
+        <p><strong>Action:</strong> Rest in dark room, hydrate, avoid screens, take medication if needed.</p>
+      </div>
+      <div class="card">
+        <h3>😴 Fatigue</h3>
+        <p><strong>Symptoms:</strong> Tiredness, low energy, weakness</p>
+        <p><strong>Action:</strong> Get adequate sleep, eat nutritious food, exercise regularly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p style="text-align: center; color: var(--text-gray); padding: 40px; font-size: 14px;">
+  ⚠️ <strong>Disclaimer:</strong> This AI checker provides general health information only. 
+  Always consult with a healthcare professional for proper diagnosis and treatment.
+</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>

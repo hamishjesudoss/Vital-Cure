@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pharmacy - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="diseases.html">Diseases</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Pharmacy Search</h1>
+  <p>Find medicines, health products, and wellness items</p>
+</section>
+
+<section style="padding: 60px 32px; background: rgba(14, 165, 165, 0.05);">
+  <div style="max-width: 1200px; margin: 0 auto;">
+
+    <!-- Disclaimer -->
+    <div style="background: rgba(255, 255, 255, 0.9); border: 2px solid #f59e0b; border-radius: 12px; padding: 20px; margin-bottom: 40px; text-align: center;">
+      <h3 style="color: #f59e0b; margin-bottom: 12px;">⚠️ Important Disclaimer</h3>
+      <p style="color: #374151; font-size: 14px; line-height: 1.6;">
+        This is a demonstration page showing sample medicine data. Always consult with a licensed healthcare professional before taking any medication.
+        This information is for educational purposes only and should not replace professional medical advice.
+      </p>
+    </div>
+
+    <!-- Search Bar -->
+    <div style="margin-bottom: 40px;">
+      <div style="max-width: 600px; margin: 0 auto;">
+        <div style="position: relative;">
+          <input
+            type="text"
+            id="medicineSearch"
+            placeholder="Search for medicines, health products..."
+            style="width: 100%; padding: 16px 50px 16px 20px; border: 2px solid rgba(14, 165, 165, 0.3); border-radius: 12px; font-size: 16px; background: rgba(255, 255, 255, 0.9);"
+            onkeyup="searchMedicines()"
+          >
+          <div style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); color: var(--text-gray);">
+            🔍
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Results Container -->
+    <div id="medicineResults" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 24px;">
+      <!-- Medicine cards will be populated here -->
+    </div>
+
+    <!-- No Results Message -->
+    <div id="noResults" style="text-align: center; padding: 60px; color: var(--text-gray); display: none;">
+      <h3>No medicines found</h3>
+      <p>Try searching with different keywords</p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+<script>
+// Sample medicine data (for demonstration only)
+const medicines = [
+  {
+    name: "Paracetamol 500mg",
+    searchTerm: "paracetamol 500mg tablet",
+    rating: 4.5,
+    description: "Effective pain relief and fever reducer. Contains paracetamol as active ingredient.",
+    category: "Pain Relief",
+    price: "₹25",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Amoxicillin 500mg",
+    searchTerm: "amoxicillin 500mg capsule",
+    rating: 4.2,
+    description: "Broad-spectrum antibiotic used to treat various bacterial infections.",
+    category: "Antibiotic",
+    price: "₹45",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Vitamin D3 1000 IU",
+    searchTerm: "vitamin d3 1000 iu softgel",
+    rating: 4.7,
+    description: "Essential vitamin supplement for bone health and immune system support.",
+    category: "Vitamin",
+    price: "₹180",
+    manufacturer: "Sun Pharma"
+  },
+  {
+    name: "Ibuprofen 400mg",
+    searchTerm: "ibuprofen 400mg tablet",
+    rating: 4.3,
+    description: "Non-steroidal anti-inflammatory drug for pain, fever, and inflammation relief.",
+    category: "Pain Relief",
+    price: "₹35",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Cetirizine 10mg",
+    searchTerm: "cetirizine 10mg tablet",
+    rating: 4.4,
+    description: "Antihistamine medication for allergy relief and hay fever symptoms.",
+    category: "Antihistamine",
+    price: "₹15",
+    manufacturer: "Dr. Reddy's"
+  },
+  {
+    name: "Omeprazole 20mg",
+    searchTerm: "omeprazole 20mg capsule",
+    rating: 4.1,
+    description: "Proton pump inhibitor for acid reflux, heartburn, and stomach ulcers.",
+    category: "Digestive Health",
+    price: "₹55",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Aspirin 75mg",
+    searchTerm: "aspirin 75mg tablet",
+    rating: 4.0,
+    description: "Low-dose aspirin for cardiovascular protection and pain relief.",
+    category: "Cardiovascular",
+    price: "₹8",
+    manufacturer: "Bayer"
+  },
+  {
+    name: "Metformin 500mg",
+    searchTerm: "metformin 500mg tablet",
+    rating: 4.6,
+    description: "Oral diabetes medicine that helps control blood sugar levels.",
+    category: "Diabetes",
+    price: "₹12",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Loratadine 10mg",
+    searchTerm: "loratadine 10mg tablet",
+    rating: 4.5,
+    description: "Non-drowsy antihistamine for 24-hour allergy relief.",
+    category: "Antihistamine",
+    price: "₹28",
+    manufacturer: "Cipla"
+  },
+  {
+    name: "Calcium + Vitamin D3",
+    searchTerm: "calcium vitamin d3 tablet",
+    rating: 4.8,
+    description: "Combined supplement for bone health and calcium absorption.",
+    category: "Vitamin",
+    price: "₹95",
+    manufacturer: "Sun Pharma"
+  },
+  {
+    name: "Azithromycin 500mg",
+    searchTerm: "azithromycin 500mg tablet",
+    rating: 4.3,
+    description: "Antibiotic for bacterial infections including respiratory tract infections.",
+    category: "Antibiotic",
+    price: "₹65",
+    manufacturer: "Generic"
+  },
+  {
+    name: "Folic Acid 5mg",
+    searchTerm: "folic acid 5mg tablet",
+    rating: 4.4,
+    description: "Vitamin B9 supplement important for pregnancy and red blood cell formation.",
+    category: "Vitamin",
+    price: "₹22",
+    manufacturer: "Generic"
+  }
+];
+
+// Function to render medicine cards
+function renderMedicines(medicineList) {
+  const container = document.getElementById('medicineResults');
+  const noResults = document.getElementById('noResults');
+
+  if (medicineList.length === 0) {
+    container.style.display = 'none';
+    noResults.style.display = 'block';
+    return;
+  }
+
+  container.style.display = 'grid';
+  noResults.style.display = 'none';
+
+  container.innerHTML = medicineList.map(medicine => `
+    <div class="card" style="cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease;" onclick="openMedicinePage('${medicine.name}')" onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 8px 25px rgba(14, 165, 165, 0.15)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='var(--card-shadow)';">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px;">
+        <h3 style="margin: 0; font-size: 18px; color: var(--primary);">${medicine.name}</h3>
+        <div style="display: flex; align-items: center; gap: 4px;">
+          <span style="color: #f59e0b;">★</span>
+          <span style="font-weight: 600; color: var(--text-dark);">${medicine.rating}</span>
+        </div>
+      </div>
+
+      <div style="background: rgba(14, 165, 165, 0.1); padding: 12px; border-radius: 8px; margin-bottom: 12px;">
+        <p style="margin: 0; font-size: 14px; color: var(--text-gray); line-height: 1.5;">${medicine.description}</p>
+      </div>
+
+      <div style="display: flex; justify-content: space-between; align-items: center; font-size: 14px;">
+        <span style="color: var(--text-gray);">${medicine.category}</span>
+        <span style="font-weight: 600; color: var(--primary); font-size: 16px;">${medicine.price}</span>
+      </div>
+
+      <div style="margin-top: 12px; font-size: 12px; color: var(--text-gray);">
+        Manufacturer: ${medicine.manufacturer}
+      </div>
+
+      <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(14, 165, 165, 0.2); text-align: center;">
+        <span style="font-size: 12px; color: var(--text-gray);">Click to view on Apollo247</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+// Function to open medicine page on Apollo247
+function openMedicinePage(medicineName) {
+  // Find the medicine object to get the searchTerm
+  const medicine = medicines.find(m => m.name === medicineName);
+
+  if (!medicine || !medicine.searchTerm) {
+    // Fallback to medicine name if searchTerm not found
+    const encodedName = encodeURIComponent(medicineName);
+    const apolloUrl = `https://www.apollo247.com/search?q=${encodedName}`;
+    window.open(apolloUrl, '_blank');
+    return;
+  }
+
+  // Use the specific searchTerm for more accurate results
+  const encodedSearchTerm = encodeURIComponent(medicine.searchTerm);
+  const apolloUrl = `https://www.apollo247.com/search?q=${encodedSearchTerm}`;
+
+  // Open in new tab
+  window.open(apolloUrl, '_blank');
+}
+
+// Function to search medicines
+function searchMedicines() {
+  const searchTerm = document.getElementById('medicineSearch').value.toLowerCase();
+
+  if (searchTerm === '') {
+    renderMedicines(medicines);
+    return;
+  }
+
+  const filteredMedicines = medicines.filter(medicine =>
+    medicine.name.toLowerCase().includes(searchTerm) ||
+    medicine.description.toLowerCase().includes(searchTerm) ||
+    medicine.category.toLowerCase().includes(searchTerm) ||
+    medicine.manufacturer.toLowerCase().includes(searchTerm)
+  );
+
+  renderMedicines(filteredMedicines);
+}
+
+// Function to open medicine page on Apollo247
+function openMedicinePage(medicineName) {
+  // Find the medicine object to get the searchTerm
+  const medicine = medicines.find(m => m.name === medicineName);
+
+  if (!medicine || !medicine.searchTerm) {
+    // Fallback to medicine name if searchTerm not found
+    const encodedName = encodeURIComponent(medicineName);
+    const apolloUrl = `https://www.apollo247.com/search?q=${encodedName}`;
+    window.open(apolloUrl, '_blank');
+    return;
+  }
+
+  // Use the specific searchTerm for more accurate results
+  const encodedSearchTerm = encodeURIComponent(medicine.searchTerm);
+  const apolloUrl = `https://www.apollo247.com/search?q=${encodedSearchTerm}`;
+
+  // Open in new tab
+  window.open(apolloUrl, '_blank');
+}
+
+// Initialize with all medicines
+document.addEventListener('DOMContentLoaded', () => {
+  renderMedicines(medicines);
+});
+</script>
+
+</body>
+</html>

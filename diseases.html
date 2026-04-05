@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseases - Vital Cure</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <img src="Vital Cure medical logo design.png" alt="Vital Cure Logo">
+    <span>VITAL CARE</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="services.html">Services</a>
+    <a href="diet.html">Body Care</a>
+    <a href="symptom.html">AI Checker</a>
+    <a href="pharmacy.html">Pharmacy</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="records.html">Records</a>
+    <a href="donors.html">Donors</a>
+    <a href="emergency.html">Emergency</a>
+    <a href="owners.html">Owners</a>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <h1>Diseases Information</h1>
+  <p>Search for diseases to learn about symptoms and treatments</p>
+</section>
+
+<section style="padding: 60px 32px;">
+  <div style="max-width: 800px; margin: 0 auto;">
+    <input type="text" id="searchInput" placeholder="Search for a disease..." style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 20px;">
+    <div id="results" style="display: none;"></div>
+  </div>
+</section>
+
+<script>
+const searchInput = document.getElementById('searchInput');
+const resultsDiv = document.getElementById('results');
+
+searchInput.addEventListener('input', function() {
+  const query = this.value.toLowerCase().trim();
+  if (query === '') {
+    resultsDiv.style.display = 'none';
+    resultsDiv.innerHTML = '';
+    return;
+  }
+
+  const matches = diseaseData.filter(disease => disease.name.toLowerCase().includes(query));
+  if (matches.length > 0) {
+    resultsDiv.style.display = 'block';
+    resultsDiv.innerHTML = matches.map(disease => `
+      <div style="background: rgba(14, 165, 165, 0.05); padding: 20px; margin-bottom: 20px; border-radius: 8px; border: 1px solid rgba(14, 165, 165, 0.2);">
+        <h3>${disease.name}</h3>
+        <p><strong>Symptoms:</strong> ${disease.symptoms}</p>
+        <p><strong>Treatment/Cure:</strong> ${disease.cure}</p>
+      </div>
+    `).join('');
+  } else {
+    resultsDiv.style.display = 'block';
+    resultsDiv.innerHTML = '<p>No diseases found matching your search.</p>';
+  }
+});
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
